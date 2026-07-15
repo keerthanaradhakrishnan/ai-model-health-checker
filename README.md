@@ -1,6 +1,6 @@
-🏥 AI Model Health Checker
+🏥ModelPulse AI 
 
-A machine learning validation system to evaluate model reliability beyond accuracy.
+AI Model Health Checker, a machine learning validation system to evaluate model reliability beyond accuracy.
 
 🚀 Features
 Data validation (missing values, duplicates, class imbalance)
